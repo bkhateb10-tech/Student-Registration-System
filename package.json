@@ -1,0 +1,12 @@
+{
+  "name": "student-registration-system",
+  "version": "1.0.0",
+  "description": "A small student registration system for software quality improvement coursework.",
+  "main": "src/registration.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
